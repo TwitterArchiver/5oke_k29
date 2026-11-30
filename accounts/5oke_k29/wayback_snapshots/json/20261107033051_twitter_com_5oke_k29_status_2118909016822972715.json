@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1317689258052710400",
+    "conversation_id": "2118798463345508683",
+    "created_at": "2026-11-07T03:30:51.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T04:30:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118909016822972715"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2090749040585846784",
+          "start": 0,
+          "username": "dd_zc_zz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118909016822972715",
+    "in_reply_to_user_id": "2090749040585846784",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118849599167402391",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dd_zc_zz 刮到会痛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1317689258052710400",
+        "conversation_id": "2118798463345508683",
+        "created_at": "2026-11-07T03:30:51.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T04:30:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118909016822972715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2090749040585846784",
+              "start": 0,
+              "username": "dd_zc_zz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118909016822972715",
+        "in_reply_to_user_id": "2090749040585846784",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118849599167402391",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dd_zc_zz 刮到会痛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090749040585846784",
+        "conversation_id": "2118798463345508683",
+        "created_at": "2026-11-06T23:34:45.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T00:34:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118849599167402391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1317689258052710400",
+              "start": 0,
+              "username": "5oke_k29"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118849599167402391",
+        "in_reply_to_user_id": "1317689258052710400",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118798463345508683",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@5oke_k29 脐钉痛嘛 好好看我也想打"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-10-18T04:49:45.000Z",
+        "description": "傻逼别烦不看滚 都是过检的合法上头策划 \n我的另一个@5koPainful\n交流群：https://t.co/VgEHi6jP5W\n反馈频道：https://t.co/HXYpyZkikA\n商品发布频道(本频道)：https://t.co/vlJyULXa5C",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 26,
+                "username": "5koPainful"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+TBySRMOZqn4wM…",
+                "end": 65,
+                "expanded_url": "https://t.me/+TBySRMOZqn4wM2Vk",
+                "start": 42,
+                "url": "https://t.co/VgEHi6jP5W"
+              },
+              {
+                "display_url": "t.me/LemonRCFeedBack",
+                "end": 94,
+                "expanded_url": "https://t.me/LemonRCFeedBack",
+                "start": 71,
+                "url": "https://t.co/HXYpyZkikA"
+              },
+              {
+                "display_url": "t.me/SparrowLemonade",
+                "end": 130,
+                "expanded_url": "https://t.me/SparrowLemonade",
+                "start": 107,
+                "url": "https://t.co/vlJyULXa5C"
+              }
+            ]
+          }
+        },
+        "id": "1317689258052710400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118909016822972715",
+        "name": "穹",
+        "pinned_tweet_id": "1636710279810793472",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1317689258052710400/1673097042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1682049945384407041/a7quSn3G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9622,
+          "following_count": 167,
+          "like_count": 1043,
+          "listed_count": 16,
+          "media_count": 403,
+          "tweet_count": 3617
+        },
+        "url": "",
+        "username": "5oke_k29",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T10:38:06.000Z",
+        "description": "1021   💊🩸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zzhdd",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zzhdd",
+                "start": 0,
+                "url": "https://t.co/AZ2ngin121"
+              }
+            ]
+          }
+        },
+        "id": "2090749040585846784",
+        "is_identity_verified": false,
+        "location": "心中",
+        "most_recent_tweet_id": "2118904011873284550",
+        "name": "スーユウ",
+        "pinned_tweet_id": "2101598305642004954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090749040585846784/1789379227",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117641688672002048/4XX69ebS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 161,
+          "like_count": 390,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 149
+        },
+        "url": "https://t.co/AZ2ngin121",
+        "username": "dd_zc_zz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

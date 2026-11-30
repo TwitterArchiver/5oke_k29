@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1317689258052710400",
+    "conversation_id": "2120910109056614838",
+    "created_at": "2026-11-12T19:07:56.000Z",
+    "display_text_range": [
+      15,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T20:07:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120956779249193281"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1589964590124716032",
+          "start": 0,
+          "username": "ccccx93209831"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120956779249193281",
+    "in_reply_to_user_id": "1589964590124716032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120941938233004389",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ccccx93209831 可能是我不爱梳头的原因 容易打结 今天洗头我也没想到会掉这么多🥹不过可以试试生姜洗发水"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1317689258052710400",
+        "conversation_id": "2120910109056614838",
+        "created_at": "2026-11-12T19:07:56.000Z",
+        "display_text_range": [
+          15,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T20:07:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120956779249193281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1589964590124716032",
+              "start": 0,
+              "username": "ccccx93209831"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120956779249193281",
+        "in_reply_to_user_id": "1589964590124716032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120941938233004389",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ccccx93209831 可能是我不爱梳头的原因 容易打结 今天洗头我也没想到会掉这么多🥹不过可以试试生姜洗发水"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1589964590124716032",
+        "conversation_id": "2120910109056614838",
+        "created_at": "2026-11-12T18:08:57.000Z",
+        "display_text_range": [
+          10,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T19:08:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120941938233004389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1317689258052710400",
+              "start": 0,
+              "username": "5oke_k29"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120941938233004389",
+        "in_reply_to_user_id": "1317689258052710400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120910109056614838",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@5oke_k29 宝宝我头发好少掉头发也特别严重 怎么你更严重呀 抱抱你🥺🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2020-10-18T04:49:45.000Z",
+        "description": "傻逼别烦不看滚 都是过检的合法上头策划 \n我的另一个@5koPainful",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 26,
+                "username": "5koPainful"
+              }
+            ]
+          }
+        },
+        "id": "1317689258052710400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120956779249193281",
+        "name": "穹",
+        "pinned_tweet_id": "1636710279810793472",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1317689258052710400/1673097042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1682049945384407041/a7quSn3G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9901,
+          "following_count": 175,
+          "like_count": 1050,
+          "listed_count": 18,
+          "media_count": 405,
+          "tweet_count": 3655
+        },
+        "url": "",
+        "username": "5oke_k29",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-08T12:55:03.000Z",
+        "description": "不高兴认识你",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yy.tz69.vip/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://www.yy.tz69.vip/#/register?code=KPupKXNZ",
+                "start": 0,
+                "url": "https://t.co/4rWlYXPo1U"
+              }
+            ]
+          }
+        },
+        "id": "1589964590124716032",
+        "is_identity_verified": false,
+        "location": "29元包年千G流量VPN👉",
+        "most_recent_tweet_id": "2120950431367213474",
+        "name": "我一点都不开心！",
+        "pinned_tweet_id": "1886253448363901387",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589964590124716032/1676686520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043712774644330496/F2Ib--ex_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1715,
+          "following_count": 123,
+          "like_count": 3616,
+          "listed_count": 8,
+          "media_count": 222,
+          "tweet_count": 4852
+        },
+        "url": "https://t.co/4rWlYXPo1U",
+        "username": "ccccx93209831",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
